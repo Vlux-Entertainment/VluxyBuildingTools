@@ -509,11 +509,13 @@ end
 
 --[=[
 	@param self Admin
-	@return boolean -- whether a teammate has the plugin open on this folder, or an older plugin open anywhere
+	@return boolean -- whether a teammate has the plugin open on any folder in Workspace, or an older plugin open anywhere
 ]=]
 function Admin.OthersHere(self: Admin): boolean
-	if self._folder and Admin.OthersOn(self, self._folder) then
-		return true
+	for _, object in workspace:GetDescendants() do
+		if object:IsA("Folder") and Admin.OthersOn(self, object) then
+			return true
+		end
 	end
 
 	for name, stamp in workspace:GetAttributes() do

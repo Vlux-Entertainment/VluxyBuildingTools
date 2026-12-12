@@ -111,7 +111,7 @@ function App.new(plugin: Plugin, widget: DockWidgetPluginGui, trove: Trove.Trove
 	end
 
 	local sounds = Sounds.new(plugin, function()
-		return settings.SoundEnabled
+		return settings.SoundEnabled and widget.Enabled
 	end, function()
 		return settings.SoundVolume
 	end, trove)
