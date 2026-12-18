@@ -2,9 +2,9 @@
 
 --[=[
 	The Blender-style hotkeys. `Resolve` turns a key press into an action name; the plugin decides
-	what the action does. Ctrl is only used for Ctrl+M and the Ctrl+number tool picks, and Alt for Alt+H, Alt+L, the plane locks and the
+	what the action does. Ctrl is only used for Ctrl+M and the Ctrl+number tool picks, and Alt for Alt+H, Alt+L, Alt+F, the plane locks and the
 	Alt+number options, so Studio's
-	own shortcuts keep working. W A S D Q E F and Shift are never taken: Studio uses them to fly the
+	own shortcuts keep working. W A S D Q E F and Shift are never taken (Alt+F aside): Studio uses them to fly the
 	camera, focus and multi-select.
 
 	@class Keymap
@@ -175,16 +175,16 @@ end
 		are `Lock:X`, `Lock:Y`, `Lock:Z` and `Plane:X`, `Plane:Y`, `Plane:Z`.
 ]=]
 function Keymap.Resolve(keyName: string, shift: boolean, ctrl: boolean, alt: boolean, axisKeys: boolean): Action?
+	if alt and not ctrl and not shift and (keyName == "L" or keyName == "F") then
+		return "ToggleCameraLight"
+	end
+
 	if RESERVED[keyName] then
 		return nil
 	end
 
 	if alt and not ctrl and not shift and keyName == "H" then
 		return "Unhide"
-	end
-
-	if alt and not ctrl and not shift and keyName == "L" then
-		return "ToggleCameraLight"
 	end
 
 	if ctrl and not alt and not shift and keyName == "M" then

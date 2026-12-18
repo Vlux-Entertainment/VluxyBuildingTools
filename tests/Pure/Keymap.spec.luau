@@ -77,6 +77,8 @@ return {
 		expect.equal(Keymap.Resolve("H", false, false, true, false), "Unhide")
 		expect.equal(Keymap.Resolve("L", false, false, true, false), "ToggleCameraLight")
 		expect.equal(Keymap.Resolve("L", false, false, true, true), "ToggleCameraLight")
+		expect.equal(Keymap.Resolve("F", false, false, true, false), "ToggleCameraLight")
+		expect.equal(Keymap.Resolve("F", false, false, false, false), nil)
 		expect.equal(Keymap.Resolve("L", false, false, false, false), "ToggleGrid")
 		expect.equal(Keymap.Resolve("I", false, false, false, false), "ToggleHiddenView")
 		expect.equal(Keymap.Resolve("M", false, true, false, false), "FlipArm")
