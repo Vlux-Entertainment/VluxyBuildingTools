@@ -59,7 +59,7 @@ The grid stays on, even after you close and reopen Studio, until you switch it o
 
 ## Camera light
 
-**Camera light** (or **Alt+L**) adds a light that follows your camera, for building in dark places.
+**Camera light** (or **Alt+L** or **Alt+F**) adds a light that follows your camera, for building in dark places.
 Set its **Light range** and **Light brightness**. The light is never saved into the place, and only
 you see it.
 

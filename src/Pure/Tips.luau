@@ -147,7 +147,7 @@ Tips.Entries = {
 	FrameDepth = { Text = "How thick the frame is through the wall." },
 	DoorThickness = { Text = "How thick the door panel is." },
 	DoorTransparency = { Text = "How see-through the door is." },
-	["Camera light"] = { Text = "A light that follows your camera; never saved.", Key = "Alt+L" },
+	["Camera light"] = { Text = "A light that follows your camera; never saved.", Key = "Alt+L or Alt+F" },
 	["Random rotation"] = { Text = "Turn each brush copy a random amount." },
 	["Randomize prop rotation"] = { Text = "Turn each prop a small random amount." },
 	["Set cut depth with mouse"] = { Text = "Move the mouse to set how deep the opening goes." },

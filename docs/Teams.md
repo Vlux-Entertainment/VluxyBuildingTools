@@ -81,7 +81,7 @@ If you close the plugin while a teammate still has it open, the colors and grid 
 | What | Why it is private |
 |---|---|
 | Ghost view (I) | It only changes how hidden parts look on your screen. |
-| Camera light (Alt+L) | It lives under your camera and is never saved. |
+| Camera light (Alt+L or Alt+F) | It lives under your camera and is never saved. |
 | Sounds | They play in a hidden plugin window of your own, so only you hear them. |
 | Tool options and the Settings tab | Saved in your own Studio settings. |
 

@@ -56,7 +56,7 @@ With the Prop tool on, **R** turns the prop 90° instead of rotating the selecti
 | **P** | Themes on or off |
 | hold **P** + **Scroll** | Switch the theme |
 | **L** | Surface grid on or off |
-| **Alt + L** | Camera light on or off |
+| **Alt + L** or **Alt + F** | Camera light on or off |
 
 Holding P and scrolling switches the theme without turning themes off when you let go.
 

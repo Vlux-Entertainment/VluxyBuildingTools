@@ -8,7 +8,7 @@
 
 local PluginInfo = {
 	Name = "VluxyBuildingTools",
-	Version = "1.7.48",
+	Version = "1.7.49",
 }
 
 return PluginInfo

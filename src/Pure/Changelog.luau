@@ -19,6 +19,13 @@ export type Release = { Version: string, Date: string, Changes: { string } }
 
 local Changelog: { Release } = {
 	{
+		Version = "1.7.49",
+		Date = "2026-12-18",
+		Changes = {
+			"Alt+F also switches the camera light, as well as Alt+L.",
+		},
+	},
+	{
 		Version = "1.7.48",
 		Date = "2026-11-13",
 		Changes = {
